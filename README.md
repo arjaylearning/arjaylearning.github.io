@@ -90,7 +90,8 @@ portfolio-web-app/
         ├── dashboard-operations.svg
         └── dashboard-quality.svg
 ```
-
 ## Browser support
 
 Targets current Chrome, Edge, Firefox and Safari, including mobile browsers. The implementation uses broadly supported platform APIs and progressively enhances animations with `IntersectionObserver`. If storage is unavailable, the theme toggle still works for the current page session.
+
+First Version Portfolio Project
